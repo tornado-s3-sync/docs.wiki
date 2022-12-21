@@ -1,5 +1,5 @@
 # Index
-1. [Requirements]()
+1. [Requirements](https://github.com/tornado-s3-sync/docs/wiki/Getting-Started#requirements)
 1. [How-to Install Tornado S3 Sync]()
 1. [Required Settings]()
 
