@@ -1,7 +1,7 @@
 # Index
 1. [Requirements](https://github.com/tornado-s3-sync/docs/wiki/Getting-Started#requirements)
-1. [How-to Install Tornado S3 Sync]()
-1. [Required Settings]()
+1. [How-to Install Tornado S3 Sync](https://github.com/tornado-s3-sync/docs/wiki/Getting-Started#how-to-install-tornado-s3-sync)
+1. [Required Settings](https://github.com/tornado-s3-sync/docs/wiki/Getting-Started#required-settings)
 
 # Requirements
 Before installing Tornado S3 Sync, there are a few prerequisites that must be met:
