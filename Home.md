@@ -1,1 +1,9 @@
-Welcome to the docs wiki!
+# Welcome to Tornado S3 Sync 🌪️
+Tornado S3 Sync is an easy way to sync your local files to your Amazon S3 buckets. In this wiki you'll find answers to some frequently asked questions as well as information on how to configure and use Tornado S3 Sync. 
+
+## Downloads
+Tornado S3 Sync ([MacOS App Store](https://apps.apple.com/us/app/tornado-s3-sync/id6444950344?mt=12))
+
+## Contact
+* Email: support@tornados3.com
+* GitHub: [`tornado-s3-sync/support/issues`](https://github.com/tornado-s3-sync/support/issues)
