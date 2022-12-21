@@ -1,4 +1,4 @@
-## Index
+# Index
 1. [Requirements]()
 1. [How-to Install Tornado S3 Sync]()
 1. [Required Settings]()
