@@ -3,10 +3,10 @@ Here you'll find some of the most frequently asked questions for Tornado S3 Sync
 
 ### What S3-compatible object storage providers are currently supported?
 As of writing (_July 10, 2023_), known supported S3-compatible object storage providers include:
-* [Amazon S3]()
-* [Backblaze B2]()
-* [DigitalOcean Spaces]()
-* [Scaleway Object Storage]()
+* [Amazon S3](https://aws.amazon.com/s3/)
+* [Backblaze B2](https://www.backblaze.com/b2/cloud-storage.html)
+* [DigitalOcean Spaces](https://www.digitalocean.com/products/spaces)
+* [Scaleway Object Storage](https://www.scaleway.com/en/object-storage/)
 
 When first configuring your Tornado S3 Sync application, you'll also have the option to select `Other` as an your S3 provider, however we cannot guarantee your object storage provider of choice will be supported. Often times S3-compatible object storage providers are incompatible due to differences between implementations of the S3 standard. If you _do_ come across an unsupported S3-compatible object storage provider and would like to see it supported in a future release, please feel free to [open an issue with us](https://github.com/tornado-s3-sync/support/issues)!
 
