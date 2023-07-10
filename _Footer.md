@@ -4,4 +4,4 @@
 
 [Privacy Policy](https://privacy.tornados3.com)
 
-© Jacob Card-Howe
+© 2023 Jacob Card-Howe
